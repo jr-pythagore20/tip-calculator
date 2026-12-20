@@ -3,3 +3,6 @@
 
 # Log files: created while the program runs
 *.log
+
+# Python cache files: created automatically when code is imported
+__pycache__/
